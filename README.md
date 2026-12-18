@@ -16,7 +16,7 @@ Este repositório documenta a tentativa de configuração e uso do **DIO Agent**
 * `.gitignore`
 * `AGENTS.md`
 * `CLAUDE.md`
-* `README.md`[cite: 13]
+* `README.md`
 
 ## Erro Encontrado
 
@@ -37,7 +37,7 @@ No linha:1 caractere:1
 ## Status Atual
 
 * **Situação:** Não resolvido nesta tentativa.
-* **Observação:** O ambiente não permitiu a execução direta de `hermes.exe` pelo PowerShell (`ResourceUnavailable` / `NativeCommandFailed`)[cite: 13].
+* **Observação:** O ambiente não permitiu a execução direta de `hermes.exe` pelo PowerShell (`ResourceUnavailable` / `NativeCommandFailed`)
 
 ## Agradecimentos
 
